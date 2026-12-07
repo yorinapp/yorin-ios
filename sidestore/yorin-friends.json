@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.22.11",
-          "buildVersion": "73",
-          "date": "2026-12-05T15:29:06Z",
-          "localizedDescription": "## Yorin 0.22.11 (73)\n\nA library that looks the way you want, and clear answers when a repository link can't be added.\n\n### New\n\n- **Category layouts:** choose how your library shows its categories under *Category layout*:\n  - **Sections:** every category one under the other.\n  - **Tabs:** one category at a time, swipe to move between them.\n  - **Title only:** a quick list of category names.\n- **Show in library:** every category, Default included, has a *Show in library* switch in Settings › Library › Categories. Turn one off to keep it out of the library without deleting it.\n- **Import from trackers:** Settings › Library › *Import from trackers* adds your AniList and MyAnimeList manga and anime, and your Trakt and Simkl movies and shows, to the library in status categories (Reading, Plan to read, Watching…), linked to the tracker with your progress. A preview lets you pick which lists; titles no source has get a *Search manually* shortcut.\n\n### Improved\n\n- **What can I add here?** Add repository now says which repositories work on iPhone: Yorin repositories and Aidoku source lists, and Mihon repositories through a Suwayomi server.\n- **Clear messages for links Yorin can't add:** an Aniyomi anime repository, a Mihon repository or a link that isn't a repository now gets a plain message saying why and what works instead, with a shortcut to the right place.\n\n### Fixed\n\n- **Plugin errors are no longer silent:** when a plugin repository can't be added, Yorin now says why.\n",
-          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.11-73/Yorin-Friends.ipa",
-          "size": 45675997,
+          "version": "0.22.12",
+          "buildVersion": "74",
+          "date": "2026-12-07T08:58:59Z",
+          "localizedDescription": "## Yorin 0.22.12 (74)\n\nMove a whole library to a new source in one go, and keep your sources tidy.\n\n### New\n\n- **Migrate many series at once:** in Browse › Migration, open a source and tap *Select* (or *Select all*), choose the sources to search in order and what to carry over (chapters and read progress, categories, tracking, custom cover; migrate or copy). Yorin finds the best match for each series, a few at a time (\"Found 210 of 272\"). Tap a series to change its match, search by hand or skip it, then *Migrate all*. You see the progress, can stop it, and get a summary with a way to retry any that failed. Keep Yorin open while a big batch runs.\n- **Manage sources:** one place for every repository, installed source, add-on and server, grouped by Manga, Anime and Movies & TV, with search and counts. Swipe, long-press or tap *Edit* to remove one or many. Find it in Browse › Sources, Browse's options menu, the Sources hub and Settings › Browse.\n\n### Improved\n\n- **Removing a repository** asks whether to remove the sources you installed from it too.\n- **Servers can be removed:** Suwayomi, Jellyfin, Emby and WebDAV/SMB folders can be removed from Manage sources; their sources leave your lists.\n- **Your titles are safe:** before removing a source, Yorin tells you how many library titles use it. They stay in your library, and manga can be migrated right from there.\n",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.12-74/Yorin-Friends.ipa",
+          "size": 45994492,
           "minOSVersion": "17.0"
         }
       ]
