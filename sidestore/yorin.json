@@ -26,6 +26,26 @@
           "minOSVersion": "17.0"
         }
       ]
+    },
+    {
+      "name": "Yorin Nightly",
+      "bundleIdentifier": "app.yorin.ios.nightly",
+      "developerName": "Yorin",
+      "subtitle": "Your nights, in one ring. Beta builds of Yorin for testers; installs next to the regular app.",
+      "localizedDescription": "Your nights, in one ring. Beta builds of Yorin for testers; installs next to the regular app.",
+      "iconURL": "https://raw.githubusercontent.com/yorinapp/yorin-nightly/main/sidestore/yorin-nightly-icon.png",
+      "tintColor": "#F5A94F",
+      "versions": [
+        {
+          "version": "0.22.13",
+          "buildVersion": "26120901",
+          "date": "2026-12-09T18:41:29.142Z",
+          "localizedDescription": "Yorin Nightly 0.22.13-nightly.20261209 (57cecd8c0). The first Yorin Nightly: a beta build for testers. It installs next to the regular Yorin and keeps its own library.\n\n## What's new\n\n- **Novels:** web novels, light novels and books, next to manga, anime and movies & TV. A reader made for text, web novel plugins in the LNReader format, your own EPUB and other book files, OPDS catalogs, Hardcover tracking, and sync between your devices.\n- **Set up from your account:** a new device can bring over your sources, plugins and servers from your Yorin account in one go.\n- **Sources on one page:** repos, extensions, add-ons and servers together, reachable from Settings.\n- **Reading habits:** an optional daily goal with a streak. Off until you turn it on in Settings.\n- **Search opens on what you're in:** in manga mode it searches manga, in anime mode anime, and so on. You can still switch.\n- **Library (iPhone):** glass toolbar and category chips. Settings › Library › Category header lets the headers stick under the top bar or scroll away.\n- **Sites with a browser check:** when a site asks for a quick check, Yorin offers \"Pass the check\" and carries on by itself afterwards. A site that refuses outright now says so, with Try again and Open in browser.\n- Smaller fixes: dark sheets on dark themes (iPhone), Novels Browse lined up with the other modes, tidier Settings icons.\n\n## Install\n\n- **iPhone:** open the Yorin source in SideStore (the same one as the regular app) and install Yorin Nightly from it.\n- **Android and Android TV:** install YorinNightly-0.22.13-nightly.20261209-universal.apk (or the arm64 or armeabi-v7a one).\n- **macOS and Windows:** the .dmg or the setup .exe. The macOS build isn't notarised: right-click > Open the first time. Windows shows a SmartScreen warning.\n\nInstalled nightlies update themselves from here.\n",
+          "downloadURL": "https://github.com/yorinapp/yorin-nightly/releases/download/nightly-20261209/YorinNightly.ipa",
+          "size": 43859485,
+          "minOSVersion": "17.0"
+        }
+      ]
     }
   ],
   "news": []
