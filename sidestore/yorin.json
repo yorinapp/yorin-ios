@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.22.14",
-          "buildVersion": "76",
-          "date": "2026-12-10T20:46:35Z",
-          "localizedDescription": "## Yorin 0.22.14 (76)\n\nNovels is now Books: the section for web novels, light novels and books has a new name, nothing else changes.\n\n### Improved\n\n- **Novels is now Books:** the section is called Books, with Book sources and Search books (the Sources tab for book servers is now Book servers). Your library, settings and backups stay as they are.\n\n### Coming next\n\n- **Goodreads import:** Import your Goodreads library (shelves, ratings and read dates) from its export.\n",
-          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.14-76/Yorin.ipa",
-          "size": 45753548,
+          "version": "0.22.15",
+          "buildVersion": "77",
+          "date": "2026-12-10T23:22:33Z",
+          "localizedDescription": "## Yorin 0.22.15 (77)\n\nA tidier source sheet.\n\n### Improved\n\n- **Source settings:** a source's settings show as clean rows you can change right in its sheet, and *All settings* appears only when there is more to see.\n\n### Fixed\n\n- **Source status:** the status card under a source's name no longer leaves an empty line under its message.\n\n### Coming next\n\n- **Goodreads import:** Import your Goodreads library (shelves, ratings and read dates) from its export.\n",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.15-77/Yorin.ipa",
+          "size": 45752485,
           "minOSVersion": "17.0"
         }
       ]
