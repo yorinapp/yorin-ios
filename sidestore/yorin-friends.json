@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.22.17",
-          "buildVersion": "79",
-          "date": "2026-12-11T11:10:23Z",
-          "localizedDescription": "## Yorin 0.22.17 (79)\n\nYour title pages, your way.\n\n### New\n\n- **Customizable title pages:** pick the button bar's style (Connected, Tiles or Compact), which buttons it shows and in what order, theme-coloured or white icons, Share next to ⋯ at the top right, and what the ⋯ menu shows. Each type (manga, anime, movies, books) keeps its own layout, or use one for all. Open ⋯ › *Customize page*, with a live preview of the title you're on, or Settings › Appearance › *Title pages*.\n- **Show other title:** the original or English title shows under the name, when there is one.\n\n### Improved\n\n- **Description:** a manga's description shows three full lines before *More*.\n\n### Coming next\n\n- **Goodreads import:** Import your Goodreads library (shelves, ratings and read dates) from its export.\n",
-          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.17-79/Yorin-Friends.ipa",
-          "size": 52155373,
+          "version": "0.22.18",
+          "buildVersion": "80",
+          "date": "2026-12-11T14:18:17Z",
+          "localizedDescription": "## Yorin 0.22.18 (80)\n\nChapter selection that answers back.\n\n### Fixed\n\n- **Chapter selection:** Read, Unread, Bookmark and Download on selected chapters now respond with a tap and close the selection, so you see the change on the list right away (downloads start as before).\n\n### Coming next\n\n- **Goodreads import:** Import your Goodreads library (shelves, ratings and read dates) from its export.\n",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.18-80/Yorin-Friends.ipa",
+          "size": 52154664,
           "minOSVersion": "17.0"
         }
       ]
