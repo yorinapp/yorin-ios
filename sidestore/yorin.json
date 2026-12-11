@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.22.15",
-          "buildVersion": "77",
-          "date": "2026-12-10T23:22:33Z",
-          "localizedDescription": "## Yorin 0.22.15 (77)\n\nA tidier source sheet.\n\n### Improved\n\n- **Source settings:** a source's settings show as clean rows you can change right in its sheet, and *All settings* appears only when there is more to see.\n\n### Fixed\n\n- **Source status:** the status card under a source's name no longer leaves an empty line under its message.\n\n### Coming next\n\n- **Goodreads import:** Import your Goodreads library (shelves, ratings and read dates) from its export.\n",
-          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.15-77/Yorin.ipa",
-          "size": 45752485,
+          "version": "0.22.16",
+          "buildVersion": "78",
+          "date": "2026-12-11T08:08:13Z",
+          "localizedDescription": "## Yorin 0.22.16 (78)\n\nFaster chapter switching, and today's reading in Recents.\n\n### Improved\n\n- **Faster chapter switching:** Next and Previous chapter respond at once, in the regular and the minimal reader. A chapter loaded ahead opens instantly, and tapping twice moves two chapters.\n- **Today's reading:** a card at the top of Recents shows the chapters and time you read today, with your goal and streak. Turn it off in Recents' display options.\n\n### Coming next\n\n- **Goodreads import:** Import your Goodreads library (shelves, ratings and read dates) from its export.\n",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.16-78/Yorin.ipa",
+          "size": 45773368,
           "minOSVersion": "17.0"
         }
       ]
