@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.22.16",
-          "buildVersion": "78",
-          "date": "2026-12-11T08:08:13Z",
-          "localizedDescription": "## Yorin 0.22.16 (78)\n\nFaster chapter switching, and today's reading in Recents.\n\n### Improved\n\n- **Faster chapter switching:** Next and Previous chapter respond at once, in the regular and the minimal reader. A chapter loaded ahead opens instantly, and tapping twice moves two chapters.\n- **Today's reading:** a card at the top of Recents shows the chapters and time you read today, with your goal and streak. Turn it off in Recents' display options.\n\n### Coming next\n\n- **Goodreads import:** Import your Goodreads library (shelves, ratings and read dates) from its export.\n",
-          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.16-78/Yorin-Friends.ipa",
-          "size": 52029639,
+          "version": "0.22.17",
+          "buildVersion": "79",
+          "date": "2026-12-11T11:10:23Z",
+          "localizedDescription": "## Yorin 0.22.17 (79)\n\nYour title pages, your way.\n\n### New\n\n- **Customizable title pages:** pick the button bar's style (Connected, Tiles or Compact), which buttons it shows and in what order, theme-coloured or white icons, Share next to ⋯ at the top right, and what the ⋯ menu shows. Each type (manga, anime, movies, books) keeps its own layout, or use one for all. Open ⋯ › *Customize page*, with a live preview of the title you're on, or Settings › Appearance › *Title pages*.\n- **Show other title:** the original or English title shows under the name, when there is one.\n\n### Improved\n\n- **Description:** a manga's description shows three full lines before *More*.\n\n### Coming next\n\n- **Goodreads import:** Import your Goodreads library (shelves, ratings and read dates) from its export.\n",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.17-79/Yorin-Friends.ipa",
+          "size": 52155373,
           "minOSVersion": "17.0"
         }
       ]
