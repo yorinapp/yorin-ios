@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.22.19",
-          "buildVersion": "81",
-          "date": "2026-12-12T18:40:29Z",
-          "localizedDescription": "## Yorin 0.22.19 (81)\n\nBrowse is your source list.\n\n### New\n\n- **Browse is your source list:** each mode shows its own sources (Last used, Pinned, by language or one A–Z list, add-ons), then *Get more* from each repository with *Install all*, and a floating Add button. *Show in Sources* options hide sections. Optional type tabs in Settings › Browse.\n- **Settings › Sources:** everything in one place, one section per type (repositories, add-ons, servers and catalogs), and a page per repository to install, update or remove.\n- **Restore a Paperback backup:** open a .pas4 file to bring over your library, categories, chapters and progress. *Sources to connect* moves titles to your sources.\n- **Settings › Modes:** one switch per mode (Manga, Anime, Movies & TV, Books).\n- **Backups include manga repositories:** restoring adds the ones you're missing.\n\n### Improved\n\n- **Adding a repository:** its other indexes at the same address are added too, and GitHub page links work.\n",
-          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.19-81/Yorin-Friends.ipa",
-          "size": 52403111,
+          "version": "0.22.20",
+          "buildVersion": "82",
+          "date": "2026-12-13T12:54:24Z",
+          "localizedDescription": "## Yorin 0.22.20 (82)\n\nRemove a server you no longer use.\n\n### New\n\n- **Remove a server:** long-press a server in Settings › Sources, or use *Remove server* at the bottom of its page. It asks first, and your library titles stay.\n",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.20-82/Yorin-Friends.ipa",
+          "size": 52450428,
           "minOSVersion": "17.0"
         }
       ]
