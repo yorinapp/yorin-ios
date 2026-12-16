@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.22.20",
-          "buildVersion": "82",
-          "date": "2026-12-13T12:54:24Z",
-          "localizedDescription": "## Yorin 0.22.20 (82)\n\nRemove a server you no longer use.\n\n### New\n\n- **Remove a server:** long-press a server in Settings › Sources, or use *Remove server* at the bottom of its page. It asks first, and your library titles stay.\n",
-          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.20-82/Yorin.ipa",
-          "size": 46185724,
+          "version": "0.22.23",
+          "buildVersion": "83",
+          "date": "2026-12-16T10:25:23Z",
+          "localizedDescription": "## Yorin 0.22.23 (83)\n\nImport from Stremio, connect to a Yorin Server, and a Contributors page.\n\n### New\n\n- **Import from Stremio:** bring your library, progress and add-ons over with a link code. You see what will be added first.\n- **Connect to a Yorin Server:** use Mihon, Aniyomi and CloudStream extensions through a server someone runs. Repository links you paste are offered to it.\n- **Your library, your way:** Anime and Movies & TV get the Display options Manga has (grids, list, items per row, badges), each with its own settings. **Start in full screen** in Settings › Watching opens episodes straight into the sideways player.\n- **Contributors:** Settings › About thanks the people who wrote code for Yorin or gave it an idea, including Least Magician for the Discord idea.\n\n### Fixed\n\n- **View all:** lists such as Discover open titles the way Search does, instead of saying no source has it.\n- **Reader:** the menu when you long-press a page is readable in every theme.\n",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.23-83/Yorin.ipa",
+          "size": 47374815,
           "minOSVersion": "17.0"
         }
       ]
