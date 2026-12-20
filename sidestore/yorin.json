@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.22.26",
-          "buildVersion": "86",
-          "date": "2026-12-20T11:58:02Z",
-          "localizedDescription": "## Yorin 0.22.26 (86)\n\nSources you can tell apart, anime seasons and CloudStream for anime, and fewer crashes.\n\n### New\n\n- **Source icons and kinds:** Watching from, its menu, the player's source rows and both Play sheets (Where to watch and an anime source's servers) show each source's icon and a small badge (Aniyomi, CloudStream, Stremio or Extension). While a title opens and in the player, a **Playing from** line says which source you are using.\n- **CloudStream extensions for anime:** CloudStream extensions made for anime show up in Browse › Anime, in search and in **Watching from**. Movies and shows keep theirs under Movies & TV.\n- **Seasons for anime sources:** an anime source that lists everything as one long list now opens with the seasons picker.\n- **Search by source:** Movies & TV and Anime show each source and each add-on catalog as it answers, and a source that hangs is marked as failed after 25 seconds instead of spinning forever.\n\n### Fixed\n\n- **Fewer crashes:** the background library update and overnight downloads no longer crash when iOS starts them, and a closed connection no longer ends the app.\n- **Extensions after the engine update:** extensions and repositories on this iPhone keep working after the engine moved to a new address, with their add-ons and settings.\n- **Switching a source:** moving a title to another source works again, with no database error, and your progress stays.\n- **Play uses the source you chose** in Watching from, and the Play sheet lists the same sources, CloudStream extensions included.\n- **Search layout:** loading rows no longer widen the page.\n- **Watching from is easier to read:** the chip uses a calm background and normal text instead of red on red.\n",
-          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.26-86/Yorin.ipa",
-          "size": 56449792,
+          "version": "0.22.27",
+          "buildVersion": "87",
+          "date": "2026-12-20T15:35:46Z",
+          "localizedDescription": "## Yorin 0.22.27 (87)\n\nCloudStream installs on this iPhone that work the first time.\n\n### Fixed\n\n- **Install on this iPhone:** Run extensions on this iPhone starts the CloudStream engine and waits for it, so the first install works without Try again. A slow install whose answer gets lost is checked instead of shown as an error, and a stopped engine restarts once. You now see a clear message: starting, stopped (with a Restart button) or turned off.\n- **Outdated checksums:** CloudStream extensions whose repository lists an outdated checksum install again, instead of failing with \"The downloaded file does not match the hash in the repository\". Empty or cut-off downloads are still refused. The app downloads the new engine once at launch and keeps your extensions.\n",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.27-87/Yorin.ipa",
+          "size": 56462657,
           "minOSVersion": "17.0"
         }
       ]
