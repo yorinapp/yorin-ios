@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.22.27",
-          "buildVersion": "87",
-          "date": "2026-12-20T15:35:46Z",
-          "localizedDescription": "## Yorin 0.22.27 (87)\n\nCloudStream installs on this iPhone that work the first time.\n\n### Fixed\n\n- **Install on this iPhone:** Run extensions on this iPhone starts the CloudStream engine and waits for it, so the first install works without Try again. A slow install whose answer gets lost is checked instead of shown as an error, and a stopped engine restarts once. You now see a clear message: starting, stopped (with a Restart button) or turned off.\n- **Outdated checksums:** CloudStream extensions whose repository lists an outdated checksum install again, instead of failing with \"The downloaded file does not match the hash in the repository\". Empty or cut-off downloads are still refused. The app downloads the new engine once at launch and keeps your extensions.\n",
-          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.27-87/Yorin.ipa",
-          "size": 56462657,
+          "version": "0.22.29",
+          "buildVersion": "89",
+          "date": "2026-12-21T10:22:30Z",
+          "localizedDescription": "## Yorin 0.22.29 (89)\n\nThe engine on this iPhone stays up, and big extensions work.\n\n### Fixed\n\n- **A steadier engine:** CloudStream and extensions on this iPhone run much more reliably. The engine no longer stops when a big extension runs out of memory, and it isn't wrongly shown as stopped while it works. If it really stops, Yorin says so once and what to do.\n- **Big extensions:** Big extensions (for example big all-in-one ones) now install and work fully.\n\n### Improved\n\n- **Faster installs:** Installs show real steps (Downloading, Preparing for this iPhone, Loading) and use several cores, so they are faster.\n- **Ready in seconds:** Installed extensions are ready in seconds after opening Yorin; new ones are prepared in the background without holding up the others.\n- **Engine page:** It shows the engine's real version and runtime number, so you can see when it updated.\n- **Runtime 7:** The extension runtime updates to 7 and downloads automatically.\n",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.29-89/Yorin.ipa",
+          "size": 56483576,
           "minOSVersion": "17.0"
         }
       ]
