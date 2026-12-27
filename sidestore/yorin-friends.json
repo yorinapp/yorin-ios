@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.23.0",
-          "buildVersion": "93",
-          "date": "2026-12-24T17:29:44Z",
-          "localizedDescription": "## Yorin 0.23.0 (93)\n\nTranslation for subtitles, books and manga, plus Pin to top, Recently added and an Update errors screen.\n\n### New\n\n- **Translation:** translate subtitles in the player, chapters in the book reader, and manga and comic pages in the reader, with the text recognised and lettered right into the balloons. Caption boxes and screentone text are lettered as one block.\n- **Three ways to translate:** Online, On device (download an AI model, from fast to best quality, and delete it again when you like) or My AI key (your own OpenAI, Claude, Gemini, DeepL or compatible key). Serbian (Latin) is a target language.\n- **Reader bottom bar:** a Translate button, button names always shown, and a choice of buttons in Reader settings › Interface. The minimal layout has Translate too.\n- **Pin to top:** pin titles in your library; they stay first in every tab and sort.\n- **Recently added:** an optional row at the top of Recents (Recents display options).\n- **Update errors:** a screen with the titles the last library update could not refresh, with Retry.\n- **Pin and Hide sources:** in Browse, for manga, anime, movies and TV, and books.\n\n### Improved\n\n- **Categories:** Anime and Movies & TV have their own categories, and each library shows the ones for its mode.\n- **Books:** screens take your theme's colour, and the book reader no longer jumps when the menu shows.\n- **Where to watch:** lists the title's own source first.\n",
-          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.0-93/Yorin-Friends.ipa",
-          "size": 68728386,
+          "version": "0.23.1",
+          "buildVersion": "94",
+          "date": "2026-12-27T07:30:53Z",
+          "localizedDescription": "## Yorin 0.23.1 (94)\n\nFixes for streams and translation.\n\n### Improved\n\n- **Translation:** with your own AI key, translations read more naturally in the target language, and words the text recognition misread are translated instead of left as they were.\n\n### Fixed\n\n- **Streams:** some streams from debrid links that don't show a file type spun forever at 0:00. They now start playing.\n",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.1-94/Yorin-Friends.ipa",
+          "size": 68708309,
           "minOSVersion": "17.0"
         }
       ]
