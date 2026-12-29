@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.23.2",
-          "buildVersion": "95",
-          "date": "2026-12-28T22:08:48Z",
-          "localizedDescription": "## Yorin 0.23.2 (95)\n\nA redesigned iPad, a page width for the reader and a simpler Play.\n\n### New\n\n- **iPad:** a sidebar with a clear Mode switch (an icon rail when narrow) and shortcuts ⌘1 to ⌘7. The library is denser, with search and Continue cards. Settings is split in two columns, and Browse has a sources column you can collapse.\n- **iPad manga pages:** a full-width header, labelled action buttons that follow Customize, a bar that stays pinned as you scroll, \"Jump to\" the current chapter, a scrubber for long chapter lists and two columns of chapters. Anime and movie pages keep the side panel with Up next, Resume and Watch from.\n- **Page width:** on an iPad or in landscape, set the reader's page width from Full down to 50%, for long strip and paged reading. It replaces the wide-screen side padding and keeps your value.\n\n### Improved\n\n- **Play:** when you've picked a source in Watching from, Play uses it and doesn't ask again. A Watching from chip next to Play opens one \"Watch E<n> from\" list with Sub or Dub and each source's status.\n- **Playback:** if a source fails, the player says so and plays from another one. A Change button lets you pick.\n- **Settings:** \"When I press Play\" is gone, as Play no longer needs it.\n\n### Fixed\n\n- **iPad:** a sidebar button no longer shows over the player.\n",
-          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.2-95/Yorin-Friends.ipa",
-          "size": 69154226,
+          "version": "0.23.3",
+          "buildVersion": "96",
+          "date": "2026-12-29T08:19:53Z",
+          "localizedDescription": "## Yorin 0.23.3 (96)\n\nSteadier streaming and a source health fix.\n\n### Fixed\n\n- **Sources:** a source is no longer marked broken over one stored series, and a failed health check is ignored when real browsing just worked.\n- **Streaming:** a stream that hiccups is retried, or recovered mid-play, before the player moves to another one. Add-ons get more time to answer, anime add-on lookups try another id when one finds nothing, TorBox picks the right episode in a season pack, and links that aren't cached yet are never autoplayed.\n",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.3-96/Yorin-Friends.ipa",
+          "size": 69280622,
           "minOSVersion": "17.0"
         }
       ]
