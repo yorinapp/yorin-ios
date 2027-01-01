@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.23.4",
-          "buildVersion": "97",
-          "date": "2026-12-30T22:43:56Z",
-          "localizedDescription": "## Yorin 0.23.4 (97)\n\nMore kinds of repository links, one row per source, and Suggestions on series pages.\n\n### New\n\n- **Adding repositories:** almost every repository link now works, including folder links, project pages and app install links, with one Add repository screen and a pick list.\n- **More formats:** Paperback, Mana, Suwatte, Seanime, IReader, Sora and Hayase repositories. Kotatsu, Shosetsu, Tsundoku and other IReader extensions work through a Yorin Server 0.1.13 or newer.\n- **Seanime marketplaces:** their anime sources are in Get more, Browse and the episode picker, sources you only search have a search field, and torrent extensions have their own row. Ones that can't run say why.\n- **Suggestions:** series pages show titles from the same source and recommendations from AniList, MangaUpdates and MyAnimeList.\n\n### Improved\n\n- **Browse sources:** one row per source with a language button. Source languages apply everywhere, can be reordered, and Show every language syncs.\n- **Blocked sources:** a site check opens when a source needs it, and a busy or blocking site is explained instead of showing an empty list.\n\n### Fixed\n\n- **WebView:** Paperback, Mana and anime sources open the right page, including for the Cloudflare check.\n- **Mana:** sources that send encrypted answers load correctly.\n- **Search:** opening a result from Browse in Movies & TV or Anime no longer reloads the search page.\n",
-          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.4-97/Yorin.ipa",
-          "size": 64133740,
+          "version": "0.23.6",
+          "buildVersion": "99",
+          "date": "2027-01-01T08:50:15Z",
+          "localizedDescription": "## Yorin 0.23.6 (99)\n\nMore wiki repository links work, Seanime TypeScript extensions run, and Mana books open in Books.\n\n### New\n\n- **Seanime:** extensions written in TypeScript now run, for manga, streaming and torrents.\n- **Mana books:** Mana book sources open in Books, for HTML and text chapters.\n\n### Improved\n\n- **Repository links:** links from the community wiki that keep their list on a gh-pages branch, a versioned plugins branch or behind a repo.json now add, for Aidoku, LNReader, Mana, Paperback and Mihon repositories.\n- **Seanime:** extensions get the page-reading helpers they expect.\n\n### Fixed\n\n- **Torrent extensions:** Hayase and Seanime extensions that need AniDB episode ids now find results.\n- **Suwatte:** searches with several options work again instead of failing, and sources that need a Cloudflare check show it.\n- **Mana:** sources that use UTC dates no longer fail.\n- **Paperback:** sources whose site answers with binary data load again.\n- **Site errors:** a site that is down is shown as down, not as blocking the app on your network.\n- **IReader and Tsundoku:** sources for the same site no longer mix up, and saved novels follow their source.\n",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.6-99/Yorin.ipa",
+          "size": 64228093,
           "minOSVersion": "17.0"
         }
       ]
