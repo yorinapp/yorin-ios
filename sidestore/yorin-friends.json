@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.23.7",
-          "buildVersion": "100",
-          "date": "2027-01-01T20:00:35Z",
-          "localizedDescription": "## Yorin 0.23.7 (100)\n\nEvery Discover row now has See all, with filters, and Suggestions and Recommendations get their own pages.\n\n### New\n\n- **See all:** every Discover row now opens its full list as a poster grid that keeps loading as you scroll.\n- **Filters:** sort, movies or shows, year or decade, and genre, depending on what the row's list supports. Anime grids also keep Season and Format.\n- **Suggestions and Recommendations:** each now has its own page, opened from its row's See all or from the title's ⋮ menu. From a source now lists up to 300 titles, loading more as you scroll. Turn either row off in Settings › Library › Suggestions.\n\n### Fixed\n\n- **Seanime streaming extensions:** they now get the anime you're looking for, so extensions that look titles up by AniList id find episodes instead of nothing. Their links no longer open a broken web page.\n",
-          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.7-100/Yorin-Friends.ipa",
-          "size": 70562418,
+          "version": "0.23.8",
+          "buildVersion": "101",
+          "date": "2027-01-02T13:57:07Z",
+          "localizedDescription": "## Yorin 0.23.8 (101)\n\nAnime sources get their own place in Discover, English titles now apply everywhere, and titles without pictures get covers.\n\n### New\n\n- **Anime sources in Discover:** a Sources row on anime Discover lists your anime sources. Open one to scroll its Popular and Latest, with its filters, or go straight to its search when it only searches.\n\n### Improved\n\n- **English titles everywhere:** with Settings › Library › English titles on, anime and manga show their English name in every list: source pages, search, Browse, Discover, schedule, downloads and history, not only in your library. Shows you're watching or have downloaded get English names too, and search finds a title by either name.\n\n### Fixed\n\n- **Missing pictures:** titles and episodes from sources that send no images now show the AniList cover or a placeholder instead of an empty box.\n- **New Stremio add-ons:** an add-on you just added, removed or reordered is used right away, without restarting the app.\n",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.8-101/Yorin-Friends.ipa",
+          "size": 70739308,
           "minOSVersion": "17.0"
         }
       ]
